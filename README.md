@@ -1,5 +1,9 @@
 # Structural, Evolutionary, and Secretome Audit of Human ERFAD (`FOXRED2`) and ERp90 (`TXNDC16`) as a Candidate Tryptophan 6-Brominase
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25575661.svg)](https://doi.org/10.5281/zenodo.25575661)
+
+**Archived release:** [Zenodo (10.5281/zenodo.25575661)](https://doi.org/10.5281/zenodo.25575661).
+
 **Author:** Lucas Farias Rodrigues ([ORCID 0009-0006-5816-4771](https://orcid.org/0009-0006-5816-4771))
 
 An independent 3D structural, comparative evolutionary, transcriptomic, and secretome audit of [Claude Conjecture #292](https://conjectures.claude.com/genome-gazing/292) (*"Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan"*).

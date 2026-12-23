@@ -9,6 +9,7 @@ authors:
     given-names: "Lucas Farias"
     orcid: "https://orcid.org/0009-0006-5816-4771"
     email: "research@birnayt.com"
+doi: "10.5281/zenodo.25575661"
 repository-code: "https://github.com/birnayt/erfad-structural-audit"
 license: "MIT"
 keywords:
