@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this structural audit, variant mapping, or secretome table, please cite this repository."
+type: software
+title: "Independent 3D Structural, Evolutionary, and Secretome Audit of Human ERFAD (FOXRED2) and ERp90 (TXNDC16) as a Candidate Tryptophan 6-Brominase"
+version: 1.0.0
+date-released: 2026-12-23
+authors:
+  - family-names: "Rodrigues"
+    given-names: "Lucas Farias"
+    orcid: "https://orcid.org/0009-0006-5816-4771"
+    email: "research@birnayt.com"
+repository-code: "https://github.com/birnayt/erfad-structural-audit"
+license: "MIT"
+keywords:
+  - FOXRED2
+  - ERFAD
+  - TXNDC16
+  - ERp90
+  - 6-bromotryptophan
+  - flavin-dependent halogenase
+  - structural biology
+  - AlphaFold
+  - Foldseek
+  - Claude Conjectures

@@ -1,0 +1,93 @@
+{
+  "target_conjecture": {
+    "id": 292,
+    "version": 2,
+    "url": "https://conjectures.claude.com/genome-gazing/292"
+  },
+  "erfad_uniprot": "Q8IWF2",
+  "erp90_uniprot": "Q9P2K2",
+  "darh_uniprot": "A0A166ZN72",
+  "orof_genbank_cluster": "PX316405.1",
+  "orof_protein_id": "YHI42577.1",
+  "orof_paralog_id": "YHI42576.1",
+  "alphafold_plddt": {
+    "Q8IWF2": 87.12,
+    "Q9P2K2": 80.81,
+    "A0A166ZN72": 93.0
+  },
+  "erfad_vs_darh_superposition": {
+    "aligned_ca_pairs_lt4A": 454,
+    "rmsd_A": 1.22,
+    "tm_score": 0.879
+  },
+  "erfad_disulfides_A": {
+    "C34_C175": 2.03,
+    "C601_C615": 2.05
+  },
+  "erp90_disulfides_A": {
+    "C84_C93": 2.04,
+    "C216_C226": 2.03,
+    "C449_C456": 2.03
+  },
+  "pocket_volume_A3_3p2A_12A": {
+    "Human_ERFAD": 155,
+    "Bact_DarH": 159,
+    "FMO_2GV8": 247,
+    "FMO_4A9W": 408,
+    "FMO_4USR": 412
+  },
+  "pocket_volume_A3_3p0A_12A": {
+    "Human_ERFAD": 200,
+    "Bact_DarH": 201
+  },
+  "rigid_trp_fit_apo_nadp": {
+    "Human_ERFAD": {
+      "tested": 29200,
+      "clear_2p8A": 60,
+      "closest_c6_to_c4a_A": 4.45,
+      "closest_c5_to_c4a_A": 4.9
+    },
+    "Bact_DarH": {
+      "tested": 26400,
+      "clear_2p8A": 107,
+      "closest_c6_to_c4a_A": 4.56,
+      "closest_c5_to_c4a_A": 5.62
+    }
+  },
+  "cofactor_transplant_into_apo_erfad": {
+    "FAD_4A9W": {
+      "median_min_dist_A": 3.54,
+      "min_dist_A": 1.95,
+      "atoms_lt_2A": 1,
+      "total_atoms": 53
+    },
+    "NADPH_2GV8": {
+      "median_min_dist_A": 2.02,
+      "min_dist_A": 0.49,
+      "atoms_lt_2A": 24,
+      "total_atoms": 48,
+      "I79_dist_A": 0.49,
+      "F398_dist_A": 0.81
+    }
+  },
+  "i336_met_exclusion": {
+    "clade_met": 0,
+    "clade_total": 221,
+    "pdb100_met": 22,
+    "pdb100_total": 80,
+    "fisher_p": 1.98e-14
+  },
+  "phylogenetic_metazoa_uniprot": {
+    "TXNDC16_metazoa": 681,
+    "TXNDC16_total": 681,
+    "FOXRED2_metazoa": 608,
+    "FOXRED2_total": 622
+  },
+  "secretome_screen": {
+    "total_human_signal_proteins": 3616,
+    "mature_nterm_W": 49,
+    "secreted_W": 26,
+    "er_W": 5,
+    "cleaved_hormone_W_at_signal": 3
+  }
+}

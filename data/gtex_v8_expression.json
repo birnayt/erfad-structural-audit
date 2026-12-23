@@ -1,0 +1,4862 @@
+[
+  {
+    "median": 67.7819,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 62.6347,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.011019999999999,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 90.5087,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 53.3868,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 51.4501,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 58.82899999999999,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.62707,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.2984199999999997,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.02411,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.687398,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.963259,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.37922,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.2135,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.5556900000000002,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.32816,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.8383599999999998,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.8998400000000002,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.38437,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.64109,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 47.9402,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 169.295,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.198392,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 38.6456,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 35.5379,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 57.9556,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 27.2809,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 29.416,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.75663,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 30.1793,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 31.9293,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 14.6947,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.24192,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.46099,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.29841,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.79649,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 47.5261,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 19.4388,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.21092,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 26.0869,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 61.099,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.07164,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 19.8435,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 28.7194,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.282680000000001,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.654819999999999,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 18.3426,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 14.2595,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.7505,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 14.3804,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 15.7584,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 54.3117,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 23.3864,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.09354860000000001,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000130508.10",
+    "geneSymbol": "PXDN",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.9183,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.77071,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.11859,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.63215,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.42243,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.4919799999999999,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.7151,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.50474,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.22704,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.9157900000000003,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.7311900000000002,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.86978,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.7192,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.16855,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.31752,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.53925,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.26911,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.90292,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.39081,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.901,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.3645400000000003,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.8305549999999999,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.02718,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.5359700000000003,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.9868099999999997,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.92002,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.60299,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.47884,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.53761,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.48475,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.71623,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.48869,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.86861,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.01574,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.61684,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.61565,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.06245,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.95468,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.65763,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.01891,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.11181,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.22939,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 29208.2,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.3384,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.89093,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.694369999999999,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.4357,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.90194,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.11123,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 41.129,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.31794,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.5843800000000003,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.36239,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.1361,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000115138.10",
+    "geneSymbol": "POMC",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.380789999999999,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.8784,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.99816,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 11.1736,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.1431,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 12.9178,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.447019999999999,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.15875,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.03406,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.97353,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 16.7812,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 14.2551,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.696219999999999,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.53213,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.3089699999999995,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.43625,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.584,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.05311,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.09122,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.84111,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.5833699999999995,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.73153,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.68353,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 17.5387,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 14.2983,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.60146,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.288869999999999,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.23429,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.23042,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.051130000000001,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.92623,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.7732,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.17882,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.67507,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.40693,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.65705,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.942819999999999,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.71694,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.53244,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.4473,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 15.3039,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.9391700000000003,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.9105300000000005,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 14.1105,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.959510000000001,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.648060000000001,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.76485,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.22893,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.31381,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.2184,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.33346,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.6132,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.927219999999999,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.11384,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000087301.8",
+    "geneSymbol": "TXNDC16",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.10436,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.121893,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.67735,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.142792,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.198638,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.131633,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.31664699999999996,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 25.6069,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 101.366,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 28.3427,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.4968699999999995,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.01184,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 216.11700000000002,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 327.111,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 35.8644,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 76.318,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 32.4811,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 23.3349,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.42389,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 21.0112,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.292583,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.112926,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.130974,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.508174,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.9496469999999999,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.85955,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 34.971,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.7539900000000002,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.210779,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.14073,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.44182,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.09002660000000001,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0659794,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.377319,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.594857,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.121076,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.28547100000000003,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.153291,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0599659,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.204203,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.29597399999999996,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 41.7974,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 740.783,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.93227,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.358494,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.347918,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 73.5249,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.189663,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 225.074,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 159.173,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.319915,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.317749,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.508896,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.11508499999999999,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100604.12",
+    "geneSymbol": "CHGA",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.174592,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.636358,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.272254,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.168197,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.24931999999999999,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.09878510000000001,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.255091,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.206617,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.36897800000000003,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0811848,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.410854,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.41585200000000005,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.5053479999999999,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.446288,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.21436999999999998,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.448122,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.08780160000000001,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0780183,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.18476800000000002,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.126144,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.241529,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.72975,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.45226000000000005,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.43079,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.15974,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.110635,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.295507,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.06688889999999999,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.5656680000000001,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.06403060000000001,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.92465,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.09346439999999999,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0308803,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.402928,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.41793900000000006,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.96146,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.307171,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.256392,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0342277,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.27514099999999997,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.621672,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.311942,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.35602,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.672475,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.0545,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.22713,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.396444,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.25896,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.1403,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.52227,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.36596100000000004,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.94343,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.1023,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.12152,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000183971.6",
+    "geneSymbol": "NPW",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.21099899999999996,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.18466400000000002,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.24008800000000002,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0602761,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.12493399999999999,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.165275,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.126726,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.56596,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.278592,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.193631,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0707165,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.128389,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.115258,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.129105,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.05442869999999999,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.07201510000000001,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.18091300000000002,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.277449,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.126339,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.144109,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.30967,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000184502.3",
+    "geneSymbol": "GAST",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.114275,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0767578,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.114258,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.108116,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.120202,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.117503,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.176039,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.201557,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.307532,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.393328,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.4746099999999998,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.47684,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.605644,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.470408,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.256633,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.318318,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.565692,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.280821,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.274437,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.190579,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.154901,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0672938,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.257395,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.339062,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.311266,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.198272,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.140754,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.17114000000000001,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.112795,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.165961,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.312473,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0398612,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0334348,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0947701,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.13914400000000002,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.07203639999999999,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.41268,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.143771,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0419026,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.35636999999999996,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.380052,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.056390499999999996,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.53304,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.18825899999999998,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.322158,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.35293,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.22084600000000001,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.33112,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.114693,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.33317199999999997,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.17019600000000001,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.30873,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.191302,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.811896,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000121053.5",
+    "geneSymbol": "EPX",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.32272399999999996,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.47397399999999995,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.177645,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.6148779999999999,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.35786,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.120102,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.283942,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.784721,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.21812,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.884748,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.07355,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.2859399999999999,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.7364700000000002,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.7503900000000001,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.815913,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.08295,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.8170430000000001,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.933233,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.602526,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.8706879999999999,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.478286,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0152088,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0742473,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0890789,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.14357799999999998,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.301187,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.172028,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.303103,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.114401,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.34060100000000004,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.37528,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.423831,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.182302,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.167078,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.205075,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.442644,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.571689999999999,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.0617,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.697634,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.149598,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.132319,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.0826191,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.55573,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.388073,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.079672,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.12481500000000001,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.308679,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 13.1933,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.147492,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.19226,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.491802,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.222752,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.14110899999999998,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 21.2803,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000005381.7",
+    "geneSymbol": "MPO",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.7118,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.12175,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.55447,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.75949,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.60912,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.75712,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.91475,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 11.9635,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 15.4965,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.7556,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 21.6812,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 19.1973,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 16.9042,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 19.269000000000002,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.123439999999999,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.4054,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 11.1059,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.30534,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.471430000000001,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.37245,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.02623,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 11.8226,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 11.4407,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 12.619000000000002,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 13.6617,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.95314,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.7008900000000002,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.971419999999999,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.9715300000000004,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.8132599999999996,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.946069999999999,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.40605,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 1.88989,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.1108700000000002,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.92049,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.1595,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.88518,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 5.25068,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.035769999999999,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.63485,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 18.1764,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.17893,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.820119999999999,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.009860000000001,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.89902,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.159360000000001,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 3.8104,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.169089999999999,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 4.44198,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 11.2532,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 6.825069999999999,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 11.4551,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.321789999999999,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.392455,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000100350.14",
+    "geneSymbol": "FOXRED2",
+    "unit": "TPM"
+  },
+  {
+    "median": 63.0443,
+    "tissueSiteDetailId": "Adipose_Subcutaneous",
+    "ontologyId": "UBERON:0002190",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 67.3864,
+    "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+    "ontologyId": "UBERON:0010414",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 64.2842,
+    "tissueSiteDetailId": "Adrenal_Gland",
+    "ontologyId": "UBERON:0002369",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 86.6677,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 79.3039,
+    "tissueSiteDetailId": "Artery_Coronary",
+    "ontologyId": "UBERON:0001621",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 57.2807,
+    "tissueSiteDetailId": "Artery_Tibial",
+    "ontologyId": "UBERON:0007610",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 42.315,
+    "tissueSiteDetailId": "Bladder",
+    "ontologyId": "UBERON:0001255",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.84173,
+    "tissueSiteDetailId": "Brain_Amygdala",
+    "ontologyId": "UBERON:0001876",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.609739999999999,
+    "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+    "ontologyId": "UBERON:0009835",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 12.2089,
+    "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+    "ontologyId": "UBERON:0001873",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 17.0708,
+    "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 15.8245,
+    "tissueSiteDetailId": "Brain_Cerebellum",
+    "ontologyId": "UBERON:0002037",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 8.87635,
+    "tissueSiteDetailId": "Brain_Cortex",
+    "ontologyId": "UBERON:0001870",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.4163,
+    "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+    "ontologyId": "UBERON:0009834",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 9.5385,
+    "tissueSiteDetailId": "Brain_Hippocampus",
+    "ontologyId": "UBERON:0001954",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 13.35,
+    "tissueSiteDetailId": "Brain_Hypothalamus",
+    "ontologyId": "UBERON:0001898",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 12.6357,
+    "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+    "ontologyId": "UBERON:0001882",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 10.933,
+    "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+    "ontologyId": "UBERON:0001874",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 31.105,
+    "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+    "ontologyId": "UBERON:0006469",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 14.898,
+    "tissueSiteDetailId": "Brain_Substantia_nigra",
+    "ontologyId": "UBERON:0002038",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 61.1821,
+    "tissueSiteDetailId": "Breast_Mammary_Tissue",
+    "ontologyId": "UBERON:0008367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 195.982,
+    "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+    "ontologyId": "EFO:0002009",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 65.04899999999999,
+    "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+    "ontologyId": "EFO:0000572",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 75.8795,
+    "tissueSiteDetailId": "Cervix_Ectocervix",
+    "ontologyId": "UBERON:0012249",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 80.7684,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 34.6346,
+    "tissueSiteDetailId": "Colon_Sigmoid",
+    "ontologyId": "UBERON:0001159",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 37.79,
+    "tissueSiteDetailId": "Colon_Transverse",
+    "ontologyId": "UBERON:0001157",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 37.7255,
+    "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+    "ontologyId": "UBERON:0004550",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 45.2509,
+    "tissueSiteDetailId": "Esophagus_Mucosa",
+    "ontologyId": "UBERON:0006920",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 43.6691,
+    "tissueSiteDetailId": "Esophagus_Muscularis",
+    "ontologyId": "UBERON:0004648",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 68.2573,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 46.0965,
+    "tissueSiteDetailId": "Heart_Atrial_Appendage",
+    "ontologyId": "UBERON:0006631",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 17.8466,
+    "tissueSiteDetailId": "Heart_Left_Ventricle",
+    "ontologyId": "UBERON:0006566",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 16.9625,
+    "tissueSiteDetailId": "Kidney_Cortex",
+    "ontologyId": "UBERON:0001225",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 27.6283,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 75.145,
+    "tissueSiteDetailId": "Liver",
+    "ontologyId": "UBERON:0001114",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 42.4792,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 81.7625,
+    "tissueSiteDetailId": "Minor_Salivary_Gland",
+    "ontologyId": "UBERON:0006330",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 15.6886,
+    "tissueSiteDetailId": "Muscle_Skeletal",
+    "ontologyId": "UBERON:0011907",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 71.752,
+    "tissueSiteDetailId": "Nerve_Tibial",
+    "ontologyId": "UBERON:0001323",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 83.008,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 176.00799999999998,
+    "tissueSiteDetailId": "Pancreas",
+    "ontologyId": "UBERON:0001150",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 89.33200000000001,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 38.9633,
+    "tissueSiteDetailId": "Prostate",
+    "ontologyId": "UBERON:0002367",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 34.1727,
+    "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+    "ontologyId": "UBERON:0036149",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 39.1943,
+    "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+    "ontologyId": "UBERON:8480050",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 32.7019,
+    "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+    "ontologyId": "UBERON:0001211",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 52.2696,
+    "tissueSiteDetailId": "Spleen",
+    "ontologyId": "UBERON:0002106",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 53.7949,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 127.016,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 53.0608,
+    "tissueSiteDetailId": "Thyroid",
+    "ontologyId": "UBERON:0002046",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 67.6911,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 53.2908,
+    "tissueSiteDetailId": "Vagina",
+    "ontologyId": "UBERON:0000996",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  },
+  {
+    "median": 7.15875,
+    "tissueSiteDetailId": "Whole_Blood",
+    "ontologyId": "UBERON:0013756",
+    "datasetId": "gtex_v8",
+    "gencodeId": "ENSG00000123131.12",
+    "geneSymbol": "PRDX4",
+    "unit": "TPM"
+  }
+]
